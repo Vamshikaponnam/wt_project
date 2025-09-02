@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <style>
+            body {
+                font-family: 'Arial', sans-serif;
+                background: linear-gradient(to right, #f9f9f9, #dfe9f3);
+                margin: 0;
+                padding: 0;
+            }
+            header {
+                background-color: #4a90e2;
+                color: white;
+                padding: 15px;
+                text-align: center;
+                font-size: 24px;
+                font-weight: bold;
+                border-bottom-left-radius: 20px;
+                border-bottom-right-radius: 20px;
+            }
+            footer {
+                background-color: #333;
+                color: white;
+                text-align: center;
+                padding: 10px;
+                position: fixed;
+                width: 100%;
+                bottom: 0;
+            }
+            button, input[type="submit"] {
+                background-color: #4a90e2;
+                color: white;
+                border: none;
+                padding: 10px 20px;
+                border-radius: 8px;
+                cursor: pointer;
+            }
+            button:hover, input[type="submit"]:hover {
+                background-color: #357ABD;
+            }
+        </style>
+        
+  <meta charset="UTF-8">
+  <title>Sign In</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="index.html">My BookHaven</a>
+  </div>
+</nav>
+
+<div class="d-flex justify-content-center align-items-center vh-100">
+  <div class="card shadow p-4 border-primary" style="width: 400px;">
+    <h3 class="text-center text-primary mb-3">login page</h3>
+    <form>
+      <div class="mb-3">
+        <label class="form-label">login Id </label>
+        <input type="text" class="form-control border-primary" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input type="password" class="form-control border-primary" required>
+      </div>
+      <div class="d-grid">
+        <button type="submit" class="btn btn-primary">login </button>
+        <button type="reset" class="btn btn-dark mt-2">Reset</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>
